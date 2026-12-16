@@ -1,0 +1,8 @@
+/vendor/
+/.env
+/runtime/*
+!/runtime/.gitkeep
+/public/uploads/*
+!/public/uploads/.gitkeep
+/.phpunit.result.cache
+/composer.phar
