@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f5f7">
+<title>iOS 资源站 · iOS 教程、签名工具与玩机技巧</title>
+<meta name="description" content="iOS 实用教程、签名工具、IPA 资源与玩机技巧分享">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a84ff'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' font-size='34' font-weight='800' fill='%23fff' font-family='-apple-system,PingFang SC,sans-serif'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark">T</span>
+      <span data-site-name>iOS 资源站</span>
+    </a>
+    <nav class="header-nav">
+      <a href="./">首页</a>
+      <a href="https://github.com/iosyyds" target="_blank" rel="noopener" data-github>GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<div class="notice-bar hidden" id="noticeBar">
+  <div class="container">
+    <span class="dot"></span>
+    <span class="txt" id="noticeText"></span>
+    <button class="close" id="noticeClose" aria-label="关闭公告">×</button>
+  </div>
+</div>
+
+<div class="notice-bar hidden" id="demoBar">
+  <div class="container">
+    <span class="dot" style="background:var(--orange);box-shadow:0 0 0 4px rgba(255,149,0,.14)"></span>
+    <span class="txt">当前展示的是演示数据。在 <code>site/assets/js/config.js</code> 中填入后台接口地址后，会自动展示真实文章。</span>
+  </div>
+</div>
+
+<main>
+  <section class="hero container">
+    <div class="hero-badge"><i></i>iOS 资源 · 教程 · 工具 · 技巧</div>
+    <h1><span class="grad" data-site-name>iOS 资源站</span></h1>
+    <p class="lead" data-site-desc>iOS 实用教程、签名工具、IPA 资源与玩机技巧分享</p>
+    <form class="search-box" id="searchForm" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input type="search" id="searchInput" placeholder="搜索文章、教程、工具…" aria-label="搜索文章" maxlength="50" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </section>
+
+  <nav class="category-bar container" id="categoryBar" aria-label="文章分类"></nav>
+
+  <section class="article-section container" id="articlesAnchor">
+    <div class="section-head">
+      <h2 id="sectionTitle">最新文章</h2>
+      <span class="meta" id="resultMeta"></span>
+    </div>
+    <div class="article-grid" id="articleGrid"></div>
+    <div class="load-more-wrap hidden" id="loadMoreWrap">
+      <button class="btn-more" id="loadMoreBtn">加载更多</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span data-footer>© iOS 资源站 · 用心分享每一个 iOS 技巧</span>
+    <div class="footer-links">
+      <a data-github href="https://github.com/iosyyds" target="_blank" rel="noopener">GitHub</a>
+      <a data-contact class="hidden" href="#"></a>
+      <a data-icp class="hidden" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener"></a>
+    </div>
+  </div>
+</footer>
+
+<script src="./assets/js/config.js"></script>
+<script src="./assets/js/demo-data.js"></script>
+<script src="./assets/js/api.js"></script>
+<script src="./assets/js/index.js"></script>
+</body>
+</html>
