@@ -10,3 +10,4 @@ window.SITE_CONFIG = {
   // 每页显示的文章数量
   pageSize: 9
 };
+// 发布标记：2026-12-16
