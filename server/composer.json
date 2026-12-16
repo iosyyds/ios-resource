@@ -1,0 +1,28 @@
+{
+    "name": "iosyyds/ios-resource-server",
+    "description": "iOS 资源网后台：ThinkPHP 8 + Swoole（think-swoole）",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.0.0",
+        "topthink/framework": "8.1.*",
+        "topthink/think-swoole": "4.0.*",
+        "topthink/think-orm": "3.0.*"
+    },
+    "autoload": {
+        "psr-4": {
+            "app\\": "app"
+        }
+    },
+    "config": {
+        "preferred-install": "dist",
+        "allow-plugins": {
+            "topthink/think-installer": true
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "@php think service:discover"
+        ]
+    }
+}

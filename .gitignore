@@ -1,0 +1,16 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# 后台：依赖与本地配置（由宝塔部署脚本在服务器上生成/安装）
+server/vendor/
+server/.env
+server/composer.lock
+server/runtime/*
+!server/runtime/.gitkeep
+server/public/uploads/*
+!server/public/uploads/.gitkeep
+server/composer.phar
